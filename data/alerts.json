@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-27 22:47:19 (Hora Colombia)",
+  "checked_at": "2026-12-01 00:35:58 (Hora Colombia)",
   "regime": {
-    "regime": "NEUTRAL",
-    "icon": "\ud83d\udfe1",
-    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 728.32,
-    "spy_sma200": 730.98,
-    "spy_vs_sma200_pct": -0.36,
-    "drawdown_52w_pct": -6.52,
-    "realized_vol_20d": 32.4
+    "regime": "BULL",
+    "icon": "\ud83d\udfe2",
+    "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
+    "spy_price": 732.92,
+    "spy_sma200": 731.27,
+    "spy_vs_sma200_pct": 0.23,
+    "drawdown_52w_pct": -5.93,
+    "realized_vol_20d": 32.0
   },
   "confirmed": 0,
   "signals": [],
@@ -56,6 +56,12 @@
       ]
     },
     {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "TOST",
       "failed": [
         "Radar"
@@ -92,13 +98,7 @@
       ]
     },
     {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
+      "ticker": "ANET",
       "failed": [
         "Radar"
       ]
