@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01 00:35:58 (Hora Colombia)",
+  "checked_at": "2026-12-01 05:30:12 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -10,13 +10,185 @@
     "drawdown_52w_pct": -5.93,
     "realized_vol_20d": 32.0
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 5,
+  "signals": [
+    {
+      "ticker": "CBOE",
+      "composite": 85,
+      "prob": 95,
+      "fg": {
+        "earliness": 60,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -19.49,
+        "calidad": "EXCELENTE",
+        "upside": 15.4
+      },
+      "buffett": 85,
+      "mos": -62.6,
+      "rs_rank": 96,
+      "asof": "2026-11-30",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 355.1,
+        "tp1": 366.93,
+        "tp2": 378.76,
+        "sl": 337.36
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "GWW",
+      "composite": 85,
+      "prob": 95,
+      "fg": {
+        "earliness": 85,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -13.74,
+        "calidad": "EXCELENTE",
+        "upside": 12.7
+      },
+      "buffett": 70,
+      "mos": -78.5,
+      "rs_rank": 88,
+      "asof": "2026-11-30",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 1421.89,
+        "tp1": 1457.03,
+        "tp2": 1492.17,
+        "sl": 1369.18
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "composite": 76,
+      "prob": 95,
+      "fg": {
+        "earliness": 90,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -17.46,
+        "calidad": "BUENO",
+        "upside": 12.1
+      },
+      "buffett": 70,
+      "mos": -61.2,
+      "rs_rank": 90,
+      "asof": "2026-11-30",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 108.64,
+        "tp1": 111.09,
+        "tp2": 113.54,
+        "sl": 104.97
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "A",
+      "composite": 69,
+      "prob": 95,
+      "fg": {
+        "earliness": 90,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al activa",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -26.53,
+        "calidad": "REGULAR",
+        "upside": 11.2
+      },
+      "buffett": 85,
+      "mos": -68.7,
+      "rs_rank": 95,
+      "asof": "2026-11-30",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 179.59,
+        "tp1": 185.14,
+        "tp2": 190.69,
+        "sl": 171.27
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "EL",
+      "composite": 56,
+      "prob": 95,
+      "fg": {
+        "earliness": 60,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
+        "fase": "Se\u00f1al activa",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -20.53,
+        "calidad": "D\u00c9BIL",
+        "upside": 13.4
+      },
+      "buffett": 35,
+      "mos": -86.2,
+      "rs_rank": 92,
+      "asof": "2026-11-30",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 113.64,
+        "tp1": 117.98,
+        "tp2": 122.32,
+        "sl": 107.13
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
-      "ticker": "CTSH",
+      "ticker": "EOG",
       "failed": [
-        "Radar"
+        "Entry Zones"
       ]
     },
     {
@@ -26,19 +198,25 @@
       ]
     },
     {
-      "ticker": "CF",
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CBOE",
+      "ticker": "ACN",
       "failed": [
-        "Radar"
+        "Entry Zones"
       ]
     },
     {
       "ticker": "STZ",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
       "failed": [
         "Radar"
       ]
@@ -80,6 +258,12 @@
       ]
     },
     {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "WTS",
       "failed": [
         "Radar"
@@ -87,18 +271,6 @@
     },
     {
       "ticker": "GRMN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "FMX",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
       "failed": [
         "Radar"
       ]
