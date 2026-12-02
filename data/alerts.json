@@ -1,79 +1,44 @@
 {
-  "checked_at": "2026-12-02 07:55:52 (Hora Colombia)",
+  "checked_at": "2026-12-02 12:26:22 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.05,
-    "spy_sma200": 731.58,
-    "spy_vs_sma200_pct": 1.02,
-    "drawdown_52w_pct": -5.14,
+    "spy_price": 739.28,
+    "spy_sma200": 731.89,
+    "spy_vs_sma200_pct": 1.01,
+    "drawdown_52w_pct": -5.11,
     "realized_vol_20d": 32.2
   },
-  "confirmed": 5,
+  "confirmed": 3,
   "signals": [
     {
-      "ticker": "CBOE",
+      "ticker": "TOST",
       "composite": 85,
       "prob": 95,
       "fg": {
-        "earliness": 60,
-        "earliness_lab": "FRESCO",
-        "not_temprano": true,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -19.49,
-        "calidad": "EXCELENTE",
-        "upside": 15.4
-      },
-      "buffett": 85,
-      "mos": -62.6,
-      "rs_rank": 96,
-      "asof": "2026-11-30",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 355.1,
-        "tp1": 366.93,
-        "tp2": 378.76,
-        "sl": 337.36
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "GWW",
-      "composite": 85,
-      "prob": 95,
-      "fg": {
-        "earliness": 85,
+        "earliness": 75,
         "earliness_lab": "TEMPRANO",
         "not_temprano": false,
         "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -13.74,
+        "dif_ema": -15.11,
         "calidad": "EXCELENTE",
-        "upside": 12.7
+        "upside": 14.2
       },
-      "buffett": 70,
-      "mos": -78.5,
-      "rs_rank": 88,
-      "asof": "2026-11-30",
+      "buffett": 35,
+      "mos": -74.5,
+      "rs_rank": 44,
+      "asof": "2026-12-01",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 1421.89,
-        "tp1": 1457.03,
-        "tp2": 1492.17,
-        "sl": 1369.18
+        "entry": 34.82,
+        "tp1": 36.25,
+        "tp2": 37.68,
+        "sl": 32.67
       },
       "periods": [
         "1 Semana",
@@ -87,62 +52,28 @@
       "composite": 76,
       "prob": 95,
       "fg": {
-        "earliness": 90,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
+        "earliness": 60,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
         "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -17.46,
+        "dif_ema": -17.67,
         "calidad": "BUENO",
-        "upside": 12.1
+        "upside": 11.9
       },
       "buffett": 70,
-      "mos": -61.2,
-      "rs_rank": 90,
-      "asof": "2026-11-30",
+      "mos": -61.9,
+      "rs_rank": 47,
+      "asof": "2026-12-01",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 108.64,
-        "tp1": 111.09,
-        "tp2": 113.54,
-        "sl": 104.97
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "A",
-      "composite": 69,
-      "prob": 95,
-      "fg": {
-        "earliness": 90,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al activa",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -26.53,
-        "calidad": "REGULAR",
-        "upside": 11.2
-      },
-      "buffett": 85,
-      "mos": -68.7,
-      "rs_rank": 95,
-      "asof": "2026-11-30",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 179.59,
-        "tp1": 185.14,
-        "tp2": 190.69,
-        "sl": 171.27
+        "entry": 110.56,
+        "tp1": 113.01,
+        "tp2": 115.46,
+        "sl": 106.89
       },
       "periods": [
         "1 Semana",
@@ -154,28 +85,28 @@
       "composite": 56,
       "prob": 95,
       "fg": {
-        "earliness": 60,
-        "earliness_lab": "FRESCO",
+        "earliness": 40,
+        "earliness_lab": "MADURO",
         "not_temprano": true,
         "fase": "Se\u00f1al activa",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -20.53,
+        "dif_ema": -21.33,
         "calidad": "D\u00c9BIL",
-        "upside": 13.4
+        "upside": 13.0
       },
       "buffett": 35,
-      "mos": -86.2,
-      "rs_rank": 92,
-      "asof": "2026-11-30",
+      "mos": -86.3,
+      "rs_rank": 48,
+      "asof": "2026-12-01",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 113.64,
-        "tp1": 117.98,
-        "tp2": 122.32,
-        "sl": 107.13
+        "entry": 115.19,
+        "tp1": 119.42,
+        "tp2": 123.65,
+        "sl": 108.84
       },
       "periods": [
         "1 Semana",
@@ -186,13 +117,25 @@
   ],
   "watchlist": [
     {
-      "ticker": "EOG",
+      "ticker": "APA",
       "failed": [
         "Entry Zones"
       ]
     },
     {
-      "ticker": "DECK",
+      "ticker": "BBY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "CF",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -204,9 +147,9 @@
       ]
     },
     {
-      "ticker": "ACN",
+      "ticker": "NXPI",
       "failed": [
-        "Entry Zones"
+        "Radar"
       ]
     },
     {
@@ -228,19 +171,13 @@
       ]
     },
     {
-      "ticker": "FHI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "POWL",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "TOST",
+      "ticker": "APH",
       "failed": [
         "Radar"
       ]
@@ -252,7 +189,7 @@
       ]
     },
     {
-      "ticker": "EXPD",
+      "ticker": "CBOE",
       "failed": [
         "Radar"
       ]
@@ -265,12 +202,6 @@
     },
     {
       "ticker": "WTS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "GRMN",
       "failed": [
         "Radar"
       ]
