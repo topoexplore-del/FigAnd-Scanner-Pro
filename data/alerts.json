@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-02 12:26:22 (Hora Colombia)",
+  "checked_at": "2026-12-03 12:05:10 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.28,
-    "spy_sma200": 731.89,
-    "spy_vs_sma200_pct": 1.01,
-    "drawdown_52w_pct": -5.11,
-    "realized_vol_20d": 32.2
+    "spy_price": 739.7,
+    "spy_sma200": 732.18,
+    "spy_vs_sma200_pct": 1.03,
+    "drawdown_52w_pct": -5.06,
+    "realized_vol_20d": 31.5
   },
   "confirmed": 3,
   "signals": [
