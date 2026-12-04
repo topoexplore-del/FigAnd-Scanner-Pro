@@ -1,84 +1,17 @@
 {
-  "checked_at": "2026-12-04 06:09:02 (Hora Colombia)",
+  "checked_at": "2026-12-04 17:22:53 (Hora Colombia)",
   "regime": {
-    "regime": "BULL",
-    "icon": "\ud83d\udfe2",
-    "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.18,
-    "spy_sma200": 732.18,
-    "spy_vs_sma200_pct": 0.96,
-    "drawdown_52w_pct": -5.12,
-    "realized_vol_20d": 31.5
+    "regime": "NEUTRAL",
+    "icon": "\ud83d\udfe1",
+    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
+    "spy_price": 728.08,
+    "spy_sma200": 732.42,
+    "spy_vs_sma200_pct": -0.59,
+    "drawdown_52w_pct": -6.55,
+    "realized_vol_20d": 27.8
   },
-  "confirmed": 2,
-  "signals": [
-    {
-      "ticker": "TOST",
-      "composite": 85,
-      "prob": 95,
-      "fg": {
-        "earliness": 90,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -15.24,
-        "calidad": "EXCELENTE",
-        "upside": 14.8
-      },
-      "buffett": 35,
-      "mos": -74.8,
-      "rs_rank": 24,
-      "asof": "2026-12-03",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 35.18,
-        "tp1": 36.69,
-        "tp2": 38.2,
-        "sl": 32.91
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "DGX",
-      "composite": 76,
-      "prob": 95,
-      "fg": {
-        "earliness": 75,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -19.53,
-        "calidad": "BUENO",
-        "upside": 11.8
-      },
-      "buffett": 40,
-      "mos": -52.7,
-      "rs_rank": 49,
-      "asof": "2026-12-03",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 262.85,
-        "tp1": 268.53,
-        "tp2": 274.21,
-        "sl": 254.33
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "EOG",
@@ -159,13 +92,13 @@
       ]
     },
     {
-      "ticker": "RSI",
+      "ticker": "TOST",
       "failed": [
-        "Radar"
+        "RS (r\u00e9gimen neutral)"
       ]
     },
     {
-      "ticker": "SEZL",
+      "ticker": "RSI",
       "failed": [
         "Radar"
       ]
