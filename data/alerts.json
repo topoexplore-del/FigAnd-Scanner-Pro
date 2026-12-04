@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 04:34:12 (Hora Colombia)",
+  "checked_at": "2026-12-04 06:09:02 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -25,20 +25,20 @@
         "markov_lab": "STRONG",
         "dif_ema": -15.24,
         "calidad": "EXCELENTE",
-        "upside": 14.7
+        "upside": 14.8
       },
       "buffett": 35,
       "mos": -74.8,
-      "rs_rank": 79,
+      "rs_rank": 24,
       "asof": "2026-12-03",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
         "entry": 35.18,
-        "tp1": 36.67,
-        "tp2": 38.16,
-        "sl": 32.95
+        "tp1": 36.69,
+        "tp2": 38.2,
+        "sl": 32.91
       },
       "periods": [
         "1 Semana",
@@ -63,7 +63,7 @@
       },
       "buffett": 40,
       "mos": -52.7,
-      "rs_rank": 88,
+      "rs_rank": 49,
       "asof": "2026-12-03",
       "live": null,
       "status": null,
