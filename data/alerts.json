@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 17:22:53 (Hora Colombia)",
+  "checked_at": "2026-12-04 22:25:49 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,11 +10,91 @@
     "drawdown_52w_pct": -6.55,
     "realized_vol_20d": 27.8
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 2,
+  "signals": [
+    {
+      "ticker": "GRMN",
+      "composite": 85,
+      "prob": 95,
+      "fg": {
+        "earliness": 100,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -8.73,
+        "calidad": "EXCELENTE",
+        "upside": 14.6
+      },
+      "buffett": 85,
+      "mos": -62.9,
+      "rs_rank": 78,
+      "asof": "2026-12-04",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 287.37,
+        "tp1": 296.21,
+        "tp2": 305.05,
+        "sl": 274.11
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "NDAQ",
+      "composite": 76,
+      "prob": 95,
+      "fg": {
+        "earliness": 90,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -17.69,
+        "calidad": "BUENO",
+        "upside": 12.0
+      },
+      "buffett": 70,
+      "mos": -62.2,
+      "rs_rank": 92,
+      "asof": "2026-12-04",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 110.5,
+        "tp1": 112.98,
+        "tp2": 115.46,
+        "sl": 106.78
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
+      "ticker": "SNDK",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "EOG",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
@@ -26,9 +106,15 @@
       ]
     },
     {
-      "ticker": "BBY",
+      "ticker": "MU",
       "failed": [
-        "Analysis"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -46,11 +132,17 @@
     {
       "ticker": "OKE",
       "failed": [
-        "Radar"
+        "RS (r\u00e9gimen neutral)"
       ]
     },
     {
       "ticker": "AR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TSM",
       "failed": [
         "Radar"
       ]
@@ -74,31 +166,7 @@
       ]
     },
     {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TER",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "APH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TOST",
-      "failed": [
-        "RS (r\u00e9gimen neutral)"
-      ]
-    },
-    {
-      "ticker": "RSI",
+      "ticker": "TSM",
       "failed": [
         "Radar"
       ]
