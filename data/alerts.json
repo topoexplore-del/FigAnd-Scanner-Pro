@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07 23:03:37 (Hora Colombia)",
+  "checked_at": "2026-12-08 02:41:12 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,44 +10,11 @@
     "drawdown_52w_pct": -7.44,
     "realized_vol_20d": 27.9
   },
-  "confirmed": 2,
+  "confirmed": 3,
   "signals": [
     {
-      "ticker": "GRMN",
+      "ticker": "GWW",
       "composite": 85,
-      "prob": 95,
-      "fg": {
-        "earliness": 100,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -8.73,
-        "calidad": "EXCELENTE",
-        "upside": 14.6
-      },
-      "buffett": 85,
-      "mos": -62.9,
-      "rs_rank": 78,
-      "asof": "2026-12-04",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 287.37,
-        "tp1": 296.21,
-        "tp2": 305.05,
-        "sl": 274.11
-      },
-      "periods": [
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "NDAQ",
-      "composite": 76,
       "prob": 95,
       "fg": {
         "earliness": 90,
@@ -56,37 +23,98 @@
         "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -17.69,
-        "calidad": "BUENO",
-        "upside": 12.0
+        "dif_ema": -13.8,
+        "calidad": "EXCELENTE",
+        "upside": 12.3
       },
       "buffett": 70,
-      "mos": -62.2,
-      "rs_rank": 92,
-      "asof": "2026-12-04",
+      "mos": -79.0,
+      "rs_rank": 89,
+      "asof": "2026-12-07",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 110.5,
-        "tp1": 112.98,
-        "tp2": 115.46,
-        "sl": 106.78
+        "entry": 1457.75,
+        "tp1": 1491.58,
+        "tp2": 1525.41,
+        "sl": 1407.01
       },
       "periods": [
         "1 Semana",
         "3 Meses",
         "6 Meses"
       ]
+    },
+    {
+      "ticker": "DGX",
+      "composite": 76,
+      "prob": 95,
+      "fg": {
+        "earliness": 60,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -20.19,
+        "calidad": "BUENO",
+        "upside": 11.7
+      },
+      "buffett": 40,
+      "mos": -53.7,
+      "rs_rank": 90,
+      "asof": "2026-12-07",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 268.91,
+        "tp1": 274.66,
+        "tp2": 280.41,
+        "sl": 260.29
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "EL",
+      "composite": 56,
+      "prob": 95,
+      "fg": {
+        "earliness": 75,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al activa",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -21.96,
+        "calidad": "D\u00c9BIL",
+        "upside": 12.3
+      },
+      "buffett": 35,
+      "mos": -86.0,
+      "rs_rank": 87,
+      "asof": "2026-12-07",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 112.28,
+        "tp1": 116.16,
+        "tp2": 120.04,
+        "sl": 106.46
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
     }
   ],
   "watchlist": [
-    {
-      "ticker": "SNDK",
-      "failed": [
-        "Radar"
-      ]
-    },
     {
       "ticker": "EOG",
       "failed": [
@@ -100,25 +128,13 @@
       ]
     },
     {
-      "ticker": "APA",
+      "ticker": "BBY",
       "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CF",
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
@@ -136,19 +152,13 @@
       ]
     },
     {
-      "ticker": "AR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "TSM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
@@ -166,7 +176,31 @@
       ]
     },
     {
-      "ticker": "TSM",
+      "ticker": "STZ",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "FHI",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "STLD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
       "failed": [
         "Radar"
       ]
