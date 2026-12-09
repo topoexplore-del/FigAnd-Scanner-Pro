@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-08 20:13:09 (Hora Colombia)",
+  "checked_at": "2026-12-09 01:21:21 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 721.14,
-    "spy_sma200": 732.61,
-    "spy_vs_sma200_pct": -1.57,
-    "drawdown_52w_pct": -7.44,
-    "realized_vol_20d": 27.9
+    "spy_price": 724.36,
+    "spy_sma200": 732.84,
+    "spy_vs_sma200_pct": -1.16,
+    "drawdown_52w_pct": -7.02,
+    "realized_vol_20d": 26.5
   },
   "confirmed": 3,
   "signals": [
     {
-      "ticker": "GWW",
-      "composite": 85,
+      "ticker": "META",
+      "composite": 90,
       "prob": 95,
       "fg": {
         "earliness": 90,
@@ -23,25 +23,58 @@
         "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -13.8,
+        "dif_ema": 0.51,
         "calidad": "EXCELENTE",
-        "upside": 12.3
+        "upside": 16.7
       },
-      "buffett": 70,
-      "mos": -79.0,
-      "rs_rank": 89,
-      "asof": "2026-12-07",
+      "buffett": 85,
+      "mos": -59.9,
+      "rs_rank": 68,
+      "asof": "2026-12-08",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 1457.75,
-        "tp1": 1491.58,
-        "tp2": 1525.41,
-        "sl": 1407.01
+        "entry": 653.24,
+        "tp1": 677.84,
+        "tp2": 702.44,
+        "sl": 616.34
       },
       "periods": [
-        "1 Semana",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "CHE",
+      "composite": 79,
+      "prob": 95,
+      "fg": {
+        "earliness": 100,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -16.18,
+        "calidad": "BUENO",
+        "upside": 12.4
+      },
+      "buffett": 55,
+      "mos": -67.9,
+      "rs_rank": 77,
+      "asof": "2026-12-08",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 546.26,
+        "tp1": 559.1,
+        "tp2": 571.94,
+        "sl": 527.0
+      },
+      "periods": [
         "3 Meses",
         "6 Meses"
       ]
@@ -51,66 +84,32 @@
       "composite": 76,
       "prob": 95,
       "fg": {
-        "earliness": 60,
-        "earliness_lab": "FRESCO",
-        "not_temprano": true,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -20.19,
-        "calidad": "BUENO",
-        "upside": 11.7
-      },
-      "buffett": 40,
-      "mos": -53.7,
-      "rs_rank": 90,
-      "asof": "2026-12-07",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 268.91,
-        "tp1": 274.66,
-        "tp2": 280.41,
-        "sl": 260.29
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "EL",
-      "composite": 56,
-      "prob": 95,
-      "fg": {
         "earliness": 75,
         "earliness_lab": "TEMPRANO",
         "not_temprano": false,
-        "fase": "Se\u00f1al activa",
+        "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -21.96,
-        "calidad": "D\u00c9BIL",
-        "upside": 12.3
+        "dif_ema": -20.31,
+        "calidad": "BUENO",
+        "upside": 11.6
       },
-      "buffett": 35,
-      "mos": -86.0,
-      "rs_rank": 87,
-      "asof": "2026-12-07",
+      "buffett": 40,
+      "mos": -53.9,
+      "rs_rank": 90,
+      "asof": "2026-12-08",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 112.28,
-        "tp1": 116.16,
-        "tp2": 120.04,
-        "sl": 106.46
+        "entry": 269.91,
+        "tp1": 275.62,
+        "tp2": 281.33,
+        "sl": 261.35
       },
       "periods": [
-        "3 Meses",
-        "6 Meses"
+        "1 Semana",
+        "3 Meses"
       ]
     }
   ],
@@ -122,15 +121,9 @@
       ]
     },
     {
-      "ticker": "VLO",
+      "ticker": "CTSH",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "BBY",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -152,37 +145,13 @@
       ]
     },
     {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ACN",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
       "ticker": "STZ",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "RDDT",
+      "ticker": "PDD",
       "failed": [
         "Radar"
       ]
@@ -194,15 +163,45 @@
       ]
     },
     {
-      "ticker": "STLD",
+      "ticker": "RSI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "APH",
+      "ticker": "SEZL",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "CBOE",
       "failed": [
         "Radar"
+      ]
+    },
+    {
+      "ticker": "OVV",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "WTS",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CPAY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "TRGP",
+      "failed": [
+        "Analysis"
       ]
     }
   ]
