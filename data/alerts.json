@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11 02:31:55 (Hora Colombia)",
+  "checked_at": "2026-12-11 06:24:56 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,42 +10,10 @@
     "drawdown_52w_pct": -9.7,
     "realized_vol_20d": 27.6
   },
-  "confirmed": 3,
+  "confirmed": 1,
   "signals": [
     {
-      "ticker": "DGX",
-      "composite": 76,
-      "prob": 95,
-      "fg": {
-        "earliness": 90,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al m\u00e1xima",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -20.24,
-        "calidad": "BUENO",
-        "upside": 11.6
-      },
-      "buffett": 40,
-      "mos": -53.6,
-      "rs_rank": 90,
-      "asof": "2026-12-09",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 268.21,
-        "tp1": 273.88,
-        "tp2": 279.55,
-        "sl": 259.7
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "AZN",
+      "ticker": "GD",
       "composite": 75,
       "prob": 95,
       "fg": {
@@ -55,54 +23,22 @@
         "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -2.59,
+        "dif_ema": -2.73,
         "calidad": "BUENO",
-        "upside": 11.0
+        "upside": 10.9
       },
-      "buffett": 80,
-      "mos": -61.4,
-      "rs_rank": 91,
-      "asof": "2026-12-09",
+      "buffett": 50,
+      "mos": -47.5,
+      "rs_rank": 82,
+      "asof": "2026-12-10",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 187.38,
-        "tp1": 190.98,
-        "tp2": 194.58,
-        "sl": 181.98
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "SPGI",
-      "composite": 64,
-      "prob": 95,
-      "fg": {
-        "earliness": 90,
-        "earliness_lab": "TEMPRANO",
-        "not_temprano": false,
-        "fase": "Se\u00f1al activa",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -10.86,
-        "calidad": "REGULAR",
-        "upside": 11.9
-      },
-      "buffett": 90,
-      "mos": -66.3,
-      "rs_rank": 89,
-      "asof": "2026-12-09",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 471.83,
-        "tp1": 482.31,
-        "tp2": 492.79,
-        "sl": 456.11
+        "entry": 374.97,
+        "tp1": 382.0,
+        "tp2": 389.03,
+        "sl": 364.43
       },
       "periods": [
         "3 Meses"
@@ -111,25 +47,7 @@
   ],
   "watchlist": [
     {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "SHEL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "COP",
       "failed": [
         "Radar"
       ]
@@ -137,41 +55,11 @@
     {
       "ticker": "OKE",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
         "Radar"
       ]
     },
     {
       "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "FHI",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
-      "ticker": "TOST",
       "failed": [
         "Radar"
       ]
@@ -189,15 +77,63 @@
       ]
     },
     {
-      "ticker": "WTS",
+      "ticker": "CSCO",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CRS",
+      "ticker": "FTNT",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "ADP",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "DOCU",
       "failed": [
         "Radar"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PBA",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ICE",
+      "failed": [
+        "Analysis"
       ]
     }
   ]
