@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-11 06:24:56 (Hora Colombia)",
+  "checked_at": "2026-12-12 02:27:17 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 703.5,
-    "spy_sma200": 733.13,
-    "spy_vs_sma200_pct": -4.04,
-    "drawdown_52w_pct": -9.7,
-    "realized_vol_20d": 27.6
+    "spy_price": 705.29,
+    "spy_sma200": 733.24,
+    "spy_vs_sma200_pct": -3.81,
+    "drawdown_52w_pct": -9.47,
+    "realized_vol_20d": 27.7
   },
-  "confirmed": 1,
+  "confirmed": 2,
   "signals": [
     {
       "ticker": "GD",
@@ -42,6 +42,40 @@
       },
       "periods": [
         "3 Meses"
+      ]
+    },
+    {
+      "ticker": "SARO",
+      "composite": 66,
+      "prob": 95,
+      "fg": {
+        "earliness": 60,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
+        "fase": "Se\u00f1al activa",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -8.19,
+        "calidad": "REGULAR",
+        "upside": 14.7
+      },
+      "buffett": 5,
+      "mos": -51.0,
+      "rs_rank": 97,
+      "asof": "2026-12-11",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 28.81,
+        "tp1": 29.71,
+        "tp2": 30.61,
+        "sl": 27.46
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
       ]
     }
   ],
