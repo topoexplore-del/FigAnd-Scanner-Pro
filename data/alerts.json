@@ -1,48 +1,47 @@
 {
-  "checked_at": "2026-12-15 06:54:27 (Hora Colombia)",
+  "checked_at": "2026-12-15 11:01:11 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 697.43,
-    "spy_sma200": 733.32,
-    "spy_vs_sma200_pct": -4.89,
-    "drawdown_52w_pct": -10.48,
-    "realized_vol_20d": 27.9
+    "spy_price": 694.93,
+    "spy_sma200": 733.39,
+    "spy_vs_sma200_pct": -5.24,
+    "drawdown_52w_pct": -10.8,
+    "realized_vol_20d": 27.3
   },
   "confirmed": 2,
   "signals": [
     {
-      "ticker": "BMI",
-      "composite": 68,
+      "ticker": "GD",
+      "composite": 75,
       "prob": 95,
       "fg": {
-        "earliness": 85,
+        "earliness": 90,
         "earliness_lab": "TEMPRANO",
         "not_temprano": false,
-        "fase": "Se\u00f1al activa",
+        "fase": "Se\u00f1al m\u00e1xima",
         "markov": 3,
         "markov_lab": "STRONG",
-        "dif_ema": -16.35,
-        "calidad": "REGULAR",
-        "upside": 13.9
+        "dif_ema": -2.89,
+        "calidad": "BUENO",
+        "upside": 10.7
       },
-      "buffett": 80,
-      "mos": -70.2,
-      "rs_rank": 97,
-      "asof": "2026-12-11",
+      "buffett": 50,
+      "mos": -47.3,
+      "rs_rank": 80,
+      "asof": "2026-12-14",
       "live": null,
       "status": null,
       "max_chase": null,
       "zones": {
-        "entry": 156.52,
-        "tp1": 162.78,
-        "tp2": 169.04,
-        "sl": 147.13
+        "entry": 370.85,
+        "tp1": 377.63,
+        "tp2": 384.41,
+        "sl": 360.68
       },
       "periods": [
-        "3 Meses",
-        "6 Meses"
+        "3 Meses"
       ]
     },
     {
@@ -100,33 +99,15 @@
       ]
     },
     {
-      "ticker": "SEZL",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
-      "ticker": "CBOE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "CRS",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "YMM",
+      "ticker": "KEYS",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -148,27 +129,45 @@
       ]
     },
     {
-      "ticker": "ADP",
+      "ticker": "AMGN",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "RCL",
+      "ticker": "BMI",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "UDR",
+      "ticker": "CMCSA",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "MTCH",
+      "ticker": "BSCS",
       "failed": [
-        "Analysis"
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "BSCT",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "LMBS",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "IBDU",
+      "failed": [
+        "Game Theory"
       ]
     }
   ]
