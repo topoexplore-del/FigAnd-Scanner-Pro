@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-15 11:01:11 (Hora Colombia)",
+  "checked_at": "2026-12-16 02:21:15 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 694.93,
-    "spy_sma200": 733.39,
-    "spy_vs_sma200_pct": -5.24,
-    "drawdown_52w_pct": -10.8,
-    "realized_vol_20d": 27.3
+    "spy_price": 697.43,
+    "spy_sma200": 733.32,
+    "spy_vs_sma200_pct": -4.89,
+    "drawdown_52w_pct": -10.48,
+    "realized_vol_20d": 27.9
   },
-  "confirmed": 2,
+  "confirmed": 1,
   "signals": [
     {
       "ticker": "GD",
@@ -42,40 +42,6 @@
       },
       "periods": [
         "3 Meses"
-      ]
-    },
-    {
-      "ticker": "SARO",
-      "composite": 66,
-      "prob": 95,
-      "fg": {
-        "earliness": 60,
-        "earliness_lab": "FRESCO",
-        "not_temprano": true,
-        "fase": "Se\u00f1al activa",
-        "markov": 3,
-        "markov_lab": "STRONG",
-        "dif_ema": -8.67,
-        "calidad": "REGULAR",
-        "upside": 14.6
-      },
-      "buffett": 5,
-      "mos": -51.5,
-      "rs_rank": 98,
-      "asof": "2026-12-14",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "zones": {
-        "entry": 29.24,
-        "tp1": 30.14,
-        "tp2": 31.04,
-        "sl": 27.89
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
       ]
     }
   ],
@@ -111,12 +77,6 @@
       ]
     },
     {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "QLYS",
       "failed": [
         "Radar"
@@ -147,18 +107,6 @@
       ]
     },
     {
-      "ticker": "BSCS",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
-      "ticker": "BSCT",
-      "failed": [
-        "Game Theory"
-      ]
-    },
-    {
       "ticker": "LMBS",
       "failed": [
         "Game Theory"
@@ -166,6 +114,24 @@
     },
     {
       "ticker": "IBDU",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "IBTI",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "IBTJ",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "SUSB",
       "failed": [
         "Game Theory"
       ]
