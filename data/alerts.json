@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17 19:16:34 (Hora Colombia)",
+  "checked_at": "2026-12-17 20:15:06 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -15,6 +15,48 @@
   "watchlist": [
     {
       "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SQM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Earnings en 0d (blackout)"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Earnings en 0d (blackout)"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
       "failed": [
         "Radar"
       ]
@@ -56,15 +98,9 @@
       ]
     },
     {
-      "ticker": "SARO",
+      "ticker": "MPWR",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "SUSB",
-      "failed": [
-        "Game Theory"
       ]
     }
   ]
