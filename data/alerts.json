@@ -1,18 +1,30 @@
 {
-  "checked_at": "2026-12-17 14:34:48 (Hora Colombia)",
+  "checked_at": "2026-12-17 19:16:34 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 716.05,
-    "spy_sma200": 733.65,
-    "spy_vs_sma200_pct": -2.4,
-    "drawdown_52w_pct": -8.09,
-    "realized_vol_20d": 29.9
+    "spy_price": 719.14,
+    "spy_sma200": 733.66,
+    "spy_vs_sma200_pct": -1.98,
+    "drawdown_52w_pct": -7.69,
+    "realized_vol_20d": 30.5
   },
   "confirmed": 0,
   "signals": [],
   "watchlist": [
+    {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
     {
       "ticker": "ANET",
       "failed": [
@@ -38,15 +50,15 @@
       ]
     },
     {
-      "ticker": "SARO",
+      "ticker": "ALAB",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "BSCS",
+      "ticker": "SARO",
       "failed": [
-        "Game Theory"
+        "Radar"
       ]
     },
     {
