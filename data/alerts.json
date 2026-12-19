@@ -1,17 +1,52 @@
 {
-  "checked_at": "2026-12-18 14:33:15 (Hora Colombia)",
+  "checked_at": "2026-12-18 19:09:43 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 726.08,
-    "spy_sma200": 733.91,
-    "spy_vs_sma200_pct": -1.07,
-    "drawdown_52w_pct": -6.8,
+    "spy_price": 727.39,
+    "spy_sma200": 733.92,
+    "spy_vs_sma200_pct": -0.89,
+    "drawdown_52w_pct": -6.64,
     "realized_vol_20d": 29.9
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 1,
+  "signals": [
+    {
+      "ticker": "SARO",
+      "composite": 66,
+      "prob": 95,
+      "fg": {
+        "earliness": 75,
+        "earliness_lab": "TEMPRANO",
+        "not_temprano": false,
+        "fase": "Se\u00f1al activa",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -9.63,
+        "calidad": "REGULAR",
+        "upside": 14.0
+      },
+      "buffett": 5,
+      "mos": -50.3,
+      "rs_rank": 96,
+      "asof": "2026-12-18",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 28.53,
+        "tp1": 29.35,
+        "tp2": 30.17,
+        "sl": 27.3
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "SMCI",
