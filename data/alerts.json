@@ -1,18 +1,24 @@
 {
-  "checked_at": "2026-12-18 20:15:35 (Hora Colombia)",
+  "checked_at": "2026-12-21 17:26:41 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 727.39,
-    "spy_sma200": 733.92,
-    "spy_vs_sma200_pct": -0.89,
-    "drawdown_52w_pct": -6.64,
-    "realized_vol_20d": 29.9
+    "spy_price": 731.48,
+    "spy_sma200": 731.88,
+    "spy_vs_sma200_pct": -0.05,
+    "drawdown_52w_pct": -5.8,
+    "realized_vol_20d": 26.7
   },
   "confirmed": 0,
   "signals": [],
   "watchlist": [
+    {
+      "ticker": "NVDA",
+      "failed": [
+        "Radar"
+      ]
+    },
     {
       "ticker": "SMCI",
       "failed": [
@@ -93,12 +99,6 @@
     },
     {
       "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
       "failed": [
         "Radar"
       ]
