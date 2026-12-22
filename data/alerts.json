@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21 17:26:41 (Hora Colombia)",
+  "checked_at": "2026-12-21 22:17:33 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,8 +10,42 @@
     "drawdown_52w_pct": -5.8,
     "realized_vol_20d": 26.7
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 1,
+  "signals": [
+    {
+      "ticker": "GD",
+      "composite": 75,
+      "prob": 95,
+      "fg": {
+        "earliness": 65,
+        "earliness_lab": "FRESCO",
+        "not_temprano": true,
+        "fase": "Se\u00f1al m\u00e1xima",
+        "markov": 3,
+        "markov_lab": "STRONG",
+        "dif_ema": -3.85,
+        "calidad": "BUENO",
+        "upside": 11.2
+      },
+      "buffett": 50,
+      "mos": -47.0,
+      "rs_rank": 84,
+      "asof": "2026-12-21",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "zones": {
+        "entry": 372.65,
+        "tp1": 380.09,
+        "tp2": 387.53,
+        "sl": 361.49
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "NVDA",
@@ -26,7 +60,31 @@
       ]
     },
     {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "SQM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "BVN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SNDK",
       "failed": [
         "Radar"
       ]
@@ -38,67 +96,43 @@
       ]
     },
     {
-      "ticker": "MU",
-      "failed": [
-        "RS (r\u00e9gimen neutral)"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "failed": [
-        "RS (r\u00e9gimen neutral)"
-      ]
-    },
-    {
-      "ticker": "TSM",
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "PARR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "NEM",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "TSM",
+      "ticker": "QNST",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "AA",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PDD",
+      "ticker": "CTSH",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
+      "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
