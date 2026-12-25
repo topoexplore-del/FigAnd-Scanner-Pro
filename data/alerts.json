@@ -1,16 +1,41 @@
 {
-  "checked_at": "2026-12-24 20:55:23 (Hora Colombia)",
+  "checked_at": "2026-12-25 15:28:18 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 734.44,
-    "spy_sma200": 732.49,
-    "spy_vs_sma200_pct": 0.27,
-    "drawdown_52w_pct": -5.42,
-    "realized_vol_20d": 21.1
+    "spy_price": 740.23,
+    "spy_sma200": 732.85,
+    "spy_vs_sma200_pct": 1.01,
+    "drawdown_52w_pct": -4.68,
+    "realized_vol_20d": 21.2
   },
   "confirmed": 0,
   "signals": [],
-  "watchlist": []
+  "watchlist": [
+    {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "failed": [
+        "Radar"
+      ]
+    }
+  ]
 }
