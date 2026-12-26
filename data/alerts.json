@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25 19:58:44 (Hora Colombia)",
+  "checked_at": "2026-12-25 21:00:10 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -20,6 +20,12 @@
       ]
     },
     {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "ANET",
       "failed": [
         "Radar"
@@ -27,6 +33,12 @@
     },
     {
       "ticker": "PLTR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AVGO",
       "failed": [
         "Radar"
       ]
