@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28 19:08:40 (Hora Colombia)",
+  "checked_at": "2026-12-28 23:21:18 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
@@ -26,27 +26,81 @@
       ]
     },
     {
-      "ticker": "ANET",
+      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "AVGO",
+      "ticker": "DINO",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "AVGO",
+      "ticker": "PARR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "BSCT",
+      "ticker": "PBR",
       "failed": [
-        "Game Theory"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "PBR",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MATX",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "failed": [
+        "Radar"
       ]
     }
   ]
