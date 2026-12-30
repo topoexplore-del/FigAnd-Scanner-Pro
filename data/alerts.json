@@ -1,18 +1,48 @@
 {
-  "checked_at": "2026-12-29 21:31:15 (Hora Colombia)",
+  "checked_at": "2026-12-30 16:06:37 (Hora Colombia)",
   "regime": {
-    "regime": "BULL",
-    "icon": "\ud83d\udfe2",
-    "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 738.58,
-    "spy_sma200": 733.25,
-    "spy_vs_sma200_pct": 0.73,
-    "drawdown_52w_pct": -4.89,
-    "realized_vol_20d": 20.6
+    "regime": "NEUTRAL",
+    "icon": "\ud83d\udfe1",
+    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
+    "spy_price": 729.74,
+    "spy_sma200": 734.0,
+    "spy_vs_sma200_pct": -0.58,
+    "drawdown_52w_pct": -6.03,
+    "realized_vol_20d": 20.5
   },
   "confirmed": 0,
   "signals": [],
   "watchlist": [
+    {
+      "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "RWL",
+      "failed": [
+        "Game Theory"
+      ]
+    },
+    {
+      "ticker": "BSCT",
+      "failed": [
+        "Game Theory"
+      ]
+    },
     {
       "ticker": "JMST",
       "failed": [
