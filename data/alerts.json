@@ -1,106 +1,22 @@
 {
-  "checked_at": "2026-12-29 16:48:09 (Hora Colombia)",
+  "checked_at": "2026-12-29 21:31:15 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 736.27,
-    "spy_sma200": 733.66,
-    "spy_vs_sma200_pct": 0.36,
-    "drawdown_52w_pct": -5.19,
-    "realized_vol_20d": 20.5
+    "spy_price": 738.58,
+    "spy_sma200": 733.25,
+    "spy_vs_sma200_pct": 0.73,
+    "drawdown_52w_pct": -4.89,
+    "realized_vol_20d": 20.6
   },
   "confirmed": 0,
   "signals": [],
   "watchlist": [
     {
-      "ticker": "SMCI",
+      "ticker": "JMST",
       "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SMCI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "VLO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "DINO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PARR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PBR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PBR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SHEL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "COP",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MATX",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "RDDT",
-      "failed": [
-        "Radar"
+        "Game Theory"
       ]
     }
   ]
