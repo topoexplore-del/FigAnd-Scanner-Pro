@@ -1,17 +1,16 @@
 {
-  "checked_at": "2026-12-31 16:16:00 (Hora Colombia)",
+  "checked_at": "2026-12-31 21:29:25 (Hora Colombia)",
   "regime": {
-    "regime": "BEAR",
-    "icon": "\ud83d\udd34",
-    "advice": "Mercado bajista \u2014 alertas de compra suspendidas (preservar capital).",
-    "spy_price": 723.37,
-    "spy_sma200": 734.29,
-    "spy_vs_sma200_pct": -1.49,
-    "drawdown_52w_pct": -6.85,
-    "realized_vol_20d": 20.7
+    "regime": "NEUTRAL",
+    "icon": "\ud83d\udfe1",
+    "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
+    "spy_price": 729.61,
+    "spy_sma200": 733.99,
+    "spy_vs_sma200_pct": -0.6,
+    "drawdown_52w_pct": -6.05,
+    "realized_vol_20d": 20.5
   },
   "confirmed": 0,
   "signals": [],
-  "watchlist": [],
-  "note": "Alertas suspendidas: SPY bajo SMA200 (r\u00e9gimen bajista)."
+  "watchlist": []
 }
